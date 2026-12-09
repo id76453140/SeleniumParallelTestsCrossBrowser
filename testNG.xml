@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="TestSuite" thread-count="3" parallel="tests">
+
+    <test name="ChromeTest">
+        <parameter name="browserType" value="Chrome"/>
+        <classes>
+            <class name="parallelTest.SeleniumTest"/>
+        </classes>
+    </test>
+
+    <test name="FirefoxTest">
+        <parameter name="browserType" value="Firefox"/>
+        <classes>
+            <class name="parallelTest.SeleniumTest"/>
+        </classes>
+    </test>
+
+    <test name="EdgeTest">
+        <parameter name="browserType" value="Edge"/>
+        <classes>
+            <class name="parallelTest.SeleniumTest"/>
+        </classes>
+    </test>
+
+</suite>

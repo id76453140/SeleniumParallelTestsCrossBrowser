@@ -1,0 +1,5 @@
+$ docker compose up
+$ docker compose up -d
+$ mvn test
+$ mvn test-compile org.apache.maven.plugins:maven-surefire-plugin:3.5.4:test "-Dsurefire.suiteXmlFiles=testNG.xml"
+$ mvn test-compile

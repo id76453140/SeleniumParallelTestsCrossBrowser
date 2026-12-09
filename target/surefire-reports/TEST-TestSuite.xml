@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="181.324" tests="5" errors="0" skipped="2" failures="1">
+  <properties>
+    <property name="surefire.suiteXmlFiles" value="testNG.xml"/>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\david\Documents\PycharmProjects\SeleniumParallelTestsCrossBrowser\target\test-classes;C:\Users\david\Documents\PycharmProjects\SeleniumParallelTestsCrossBrowser\target\classes;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-java\4.54.0\selenium-java-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar;C:\Users\david\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.54.0\selenium-chrome-driver-4.54.0.jar;C:\Users\david\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.54.0\selenium-chromium-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-latest\4.54.0\selenium-devtools-latest-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v156\4.54.0\selenium-devtools-v156-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v157\4.54.0\selenium-devtools-v157-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v158\4.54.0\selenium-devtools-v158-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.54.0\selenium-edge-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.54.0\selenium-firefox-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.54.0\selenium-ie-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar;C:\Users\david\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\david\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\david\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\david\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\david\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar;C:\Users\david\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\david\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.54.0\selenium-safari-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar;C:\Users\david\.m2\repository\org\testng\testng\7.0.0\testng-7.0.0.jar;C:\Users\david\.m2\repository\com\beust\jcommander\1.72\jcommander-1.72.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Yerevan"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\david\AppData\Local\Temp\surefire9564969324621494278\surefirebooter-20261209135555216_3.jar C:\Users\david\AppData\Local\Temp\surefire9564969324621494278 2026-12-09T13-55-54_968-jvmRun1 surefire-20261209135555216_1tmp surefire_0-20261209135555216_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\david\Documents\PycharmProjects\SeleniumParallelTestsCrossBrowser\target\test-classes;C:\Users\david\Documents\PycharmProjects\SeleniumParallelTestsCrossBrowser\target\classes;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-java\4.54.0\selenium-java-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar;C:\Users\david\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.54.0\selenium-chrome-driver-4.54.0.jar;C:\Users\david\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.54.0\selenium-chromium-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-latest\4.54.0\selenium-devtools-latest-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v156\4.54.0\selenium-devtools-v156-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v157\4.54.0\selenium-devtools-v157-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v158\4.54.0\selenium-devtools-v158-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.54.0\selenium-edge-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.54.0\selenium-firefox-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.54.0\selenium-ie-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar;C:\Users\david\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\david\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\david\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\david\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\david\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar;C:\Users\david\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\david\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.54.0\selenium-safari-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar;C:\Users\david\.m2\repository\org\testng\testng\7.0.0\testng-7.0.0.jar;C:\Users\david\.m2\repository\com\beust\jcommander\1.72\jcommander-1.72.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\david"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\david\Documents\PycharmProjects\SeleniumParallelTestsCrossBrowser"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\david\AppData\Local\Temp\surefire9564969324621494278\surefirebooter-20261209135555216_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.5.1+2-LTS"/>
+    <property name="user.name" value="david"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="otel.metrics.exporter" value="none"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="otel.traces.exporter" value="none"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.5.1+2"/>
+    <property name="localRepository" value="C:\Users\david\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="otel.logs.exporter" value="none"/>
+    <property name="java.io.tmpdir" value="C:\Users\david\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.5.1"/>
+    <property name="user.dir" value="C:\Users\david\Documents\PycharmProjects\SeleniumParallelTestsCrossBrowser"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\david\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Users\david\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin;C:\Program Files\Python315\Scripts;C:\Program Files\Python315;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\WSL;C:\Program Files\dotnet;C:\Program Files\Docker\Docker\resources\bin;C:\tool\apache-maven-3.10.2\bin;C:\Program Files\Microsoft VS Code\bin;C:\Users\david\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts;C:\Users\david\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;C:\Users\david\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Program Files\Microsoft VS Code\bin\copilot-shim;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.5.1+2-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="SeleniumCrossBrowserTest" classname="parallelTest.SeleniumTest" time="11.2">
+    <system-out><![CDATA[Page title is: Google
+]]></system-out>
+    <system-err><![CDATA[Dec 09, 2026 1:55:56 PM org.openqa.selenium.remote.tracing.opentelemetry.OpenTelemetryTracer createTracer
+INFO: Using OpenTelemetry for tracing
+]]></system-err>
+  </testcase>
+  <testcase name="SeleniumCrossBrowserTest" classname="parallelTest.SeleniumTest" time="9.08">
+    <system-out><![CDATA[Page title is: Google
+]]></system-out>
+  </testcase>
+  <testcase name="SeleniumCrossBrowserTest" classname="parallelTest.SeleniumTest" time="0.0">
+    <skipped message="Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null &#10;Host info: host: &apos;DESKTOP-6BLQQ6E&apos;, ip: &apos;172.20.80.1&apos;"/>
+  </testcase>
+  <testcase name="setUp[Edge](0)" classname="parallelTest.SeleniumTest" time="161.738">
+    <failure message="Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null &#10;Host info: host: &apos;DESKTOP-6BLQQ6E&apos;, ip: &apos;172.20.80.1&apos;" type="org.openqa.selenium.SessionNotCreatedException"><![CDATA[org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
+Host info: host: 'DESKTOP-6BLQQ6E', ip: '172.20.80.1'
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:726)
+	at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:311)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:191)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:213)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:177)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:173)
+	at parallelTest.SeleniumTest.setUp(SeleniumTest.java:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:62)
+	at org.testng.internal.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:340)
+	at org.testng.internal.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:294)
+	at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:623)
+	at org.testng.TestRunner.beforeRun(TestRunner.java:613)
+	at org.testng.TestRunner.run(TestRunner.java:584)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:402)
+	at org.testng.SuiteRunner.access$000(SuiteRunner.java:41)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:443)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:67)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.5.1'
+Driver info: driver.version: RemoteWebDriver
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:438)
+	at org.openqa.selenium.remote.tracing.TracedHttpClient.execute(TracedHttpClient.java:54)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:90)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:228)
+	at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:52)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	... 24 more
+Caused by: java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture$Timeout.run(CompletableFuture.java:2828)
+	at java.base/java.util.concurrent.DelayScheduler$ScheduledForkJoinTask.compute(DelayScheduler.java:543)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.DelayScheduler.loop(DelayScheduler.java:325)
+	at java.base/java.util.concurrent.DelayScheduler.run(DelayScheduler.java:221)
+]]></failure>
+  </testcase>
+  <testcase name="tearDown" classname="parallelTest.SeleniumTest" time="0.0">
+    <skipped/>
+  </testcase>
+</testsuite>
