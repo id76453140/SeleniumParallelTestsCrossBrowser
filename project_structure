@@ -1,0 +1,11 @@
+.
+├── .dockerignore
+├── .gitattributes
+├── .gitignore
+├── docker-compose.yml
+├── docker-entrypoint.sh
+├── Dockerfile
+├── Jenkinsfile
+├── pom.xml
+├── testNG.xml
+└── src/test/java/parallelTest/SeleniumTest.java
