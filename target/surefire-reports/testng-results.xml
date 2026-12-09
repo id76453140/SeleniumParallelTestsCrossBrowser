@@ -1,13 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="1" failed="0" skipped="1">
+<testng-results ignored="0" total="3" passed="1" failed="1" skipped="1">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-09T13:55:56 GMT+04:00" name="TestSuite" finished-at="2026-12-09T13:58:57 GMT+04:00" duration-ms="180738">
+  <suite started-at="2026-12-09T15:13:41 GMT+04:00" name="TestSuite" finished-at="2026-12-09T15:16:42 GMT+04:00" duration-ms="181049">
     <groups>
     </groups>
-    <test started-at="2026-12-09T13:55:56 GMT+04:00" name="FirefoxTest" finished-at="2026-12-09T13:56:25 GMT+04:00" duration-ms="29178">
+    <test started-at="2026-12-09T15:13:41 GMT+04:00" name="ChromeTest" finished-at="2026-12-09T15:13:51 GMT+04:00" duration-ms="10063">
       <class name="parallelTest.SeleniumTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:parallelTest.SeleniumTest@6328d34a]" started-at="2026-12-09T13:55:56 GMT+04:00" name="setUp" finished-at="2026-12-09T13:56:15 GMT+04:00" duration-ms="18989" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:parallelTest.SeleniumTest@279ad2e3]" started-at="2026-12-09T15:13:41 GMT+04:00" name="setUp" finished-at="2026-12-09T15:13:47 GMT+04:00" duration-ms="6044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SeleniumCrossBrowserTest()[pri:0, instance:parallelTest.SeleniumTest@279ad2e3]" started-at="2026-12-09T15:13:47 GMT+04:00" name="SeleniumCrossBrowserTest" finished-at="2026-12-09T15:13:51 GMT+04:00" duration-ms="3720" status="FAIL">
+          <exception class="org.openqa.selenium.ElementNotInteractableException">
+            <message>
+              <![CDATA[element not interactable
+  (Session info: chrome=158.0.8127.88)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.5.1'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [ba8df6c95bcddb638cadf7a9721cc0d0, clickElement {id=f.542869BA3C20EBBB410FD2BF23B82F60.d.5B3046FB55F98888AD95875E7C7D2F1B.e.8}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:39399}, goog:processID: 588, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.19.0.3:4444/sessio..., se:cdpVersion: 158.0.8127.88, se:containerName: 8ed46c0c0bc9, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.19.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.19.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on linux (ba8df6c95bcddb638cadf7a9721cc0d0)] -> xpath: //*[@id='menu']/a[2]/li]
+Session ID: ba8df6c95bcddb638cadf7a9721cc0d0]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=158.0.8127.88)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.5.1'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [ba8df6c95bcddb638cadf7a9721cc0d0, clickElement {id=f.542869BA3C20EBBB410FD2BF23B82F60.d.5B3046FB55F98888AD95875E7C7D2F1B.e.8}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:39399}, goog:processID: 588, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.19.0.3:4444/sessio..., se:cdpVersion: 158.0.8127.88, se:containerName: 8ed46c0c0bc9, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.19.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.19.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on linux (ba8df6c95bcddb638cadf7a9721cc0d0)] -> xpath: //*[@id='menu']/a[2]/li]
+Session ID: ba8df6c95bcddb638cadf7a9721cc0d0
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:52)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+at parallelTest.SeleniumTest.SeleniumCrossBrowserTest(SeleniumTest.java:57)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:584)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:172)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:804)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:145)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:770)
+at org.testng.TestRunner.run(TestRunner.java:591)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:402)
+at org.testng.SuiteRunner.access$000(SuiteRunner.java:41)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:443)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:67)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementNotInteractableException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SeleniumCrossBrowserTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:parallelTest.SeleniumTest@279ad2e3]" started-at="2026-12-09T15:13:51 GMT+04:00" name="tearDown" finished-at="2026-12-09T15:13:51 GMT+04:00" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- parallelTest.SeleniumTest -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-12-09T15:13:41 GMT+04:00" name="FirefoxTest" finished-at="2026-12-09T15:14:03 GMT+04:00" duration-ms="21339">
+      <class name="parallelTest.SeleniumTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:parallelTest.SeleniumTest@6328d34a]" started-at="2026-12-09T15:13:41 GMT+04:00" name="setUp" finished-at="2026-12-09T15:13:53 GMT+04:00" duration-ms="11467" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,19 +96,19 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="SeleniumCrossBrowserTest()[pri:0, instance:parallelTest.SeleniumTest@6328d34a]" started-at="2026-12-09T13:56:15 GMT+04:00" name="SeleniumCrossBrowserTest" finished-at="2026-12-09T13:56:24 GMT+04:00" duration-ms="9079" status="PASS">
+        <test-method signature="SeleniumCrossBrowserTest()[pri:0, instance:parallelTest.SeleniumTest@6328d34a]" started-at="2026-12-09T15:13:53 GMT+04:00" name="SeleniumCrossBrowserTest" finished-at="2026-12-09T15:14:01 GMT+04:00" duration-ms="8299" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- SeleniumCrossBrowserTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:parallelTest.SeleniumTest@6328d34a]" started-at="2026-12-09T13:56:24 GMT+04:00" name="tearDown" finished-at="2026-12-09T13:56:25 GMT+04:00" duration-ms="1100" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:parallelTest.SeleniumTest@6328d34a]" started-at="2026-12-09T15:14:01 GMT+04:00" name="tearDown" finished-at="2026-12-09T15:14:03 GMT+04:00" duration-ms="1563" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- parallelTest.SeleniumTest -->
     </test> <!-- FirefoxTest -->
-    <test started-at="2026-12-09T13:55:56 GMT+04:00" name="EdgeTest" finished-at="2026-12-09T13:58:57 GMT+04:00" duration-ms="180738">
+    <test started-at="2026-12-09T15:13:41 GMT+04:00" name="EdgeTest" finished-at="2026-12-09T15:16:42 GMT+04:00" duration-ms="181049">
       <class name="parallelTest.SeleniumTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:parallelTest.SeleniumTest@2ea6137]" started-at="2026-12-09T13:55:56 GMT+04:00" name="setUp" finished-at="2026-12-09T13:58:57 GMT+04:00" duration-ms="180723" status="FAIL">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:parallelTest.SeleniumTest@2ea6137]" started-at="2026-12-09T15:13:41 GMT+04:00" name="setUp" finished-at="2026-12-09T15:16:42 GMT+04:00" duration-ms="181033" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -97,7 +175,7 @@ at java.base/java.util.concurrent.DelayScheduler.run(DelayScheduler.java:221)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="SeleniumCrossBrowserTest()[pri:0, instance:parallelTest.SeleniumTest@2ea6137]" started-at="2026-12-09T13:58:57 GMT+04:00" name="SeleniumCrossBrowserTest" finished-at="2026-12-09T13:58:57 GMT+04:00" duration-ms="0" status="SKIP">
+        <test-method signature="SeleniumCrossBrowserTest()[pri:0, instance:parallelTest.SeleniumTest@2ea6137]" started-at="2026-12-09T15:16:42 GMT+04:00" name="SeleniumCrossBrowserTest" finished-at="2026-12-09T15:16:42 GMT+04:00" duration-ms="0" status="SKIP">
           <exception class="org.openqa.selenium.SessionNotCreatedException">
             <message>
               <![CDATA[Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
@@ -157,7 +235,7 @@ at java.base/java.util.concurrent.DelayScheduler.run(DelayScheduler.java:221)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- SeleniumCrossBrowserTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:parallelTest.SeleniumTest@2ea6137]" started-at="2026-12-09T13:58:57 GMT+04:00" name="tearDown" finished-at="1970-01-01T04:00:00 GMT+04:00" duration-ms="-1796810337044" status="SKIP">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:parallelTest.SeleniumTest@2ea6137]" started-at="2026-12-09T15:16:42 GMT+04:00" name="tearDown" finished-at="1970-01-01T04:00:00 GMT+04:00" duration-ms="-1796815002790" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

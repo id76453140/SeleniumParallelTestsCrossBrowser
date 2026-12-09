@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="181.324" tests="5" errors="0" skipped="2" failures="1">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="181.983" tests="5" errors="0" skipped="2" failures="2">
   <properties>
     <property name="surefire.suiteXmlFiles" value="testNG.xml"/>
     <property name="java.specification.version" value="25"/>
@@ -16,7 +16,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\david\AppData\Local\Temp\surefire9564969324621494278\surefirebooter-20261209135555216_3.jar C:\Users\david\AppData\Local\Temp\surefire9564969324621494278 2026-12-09T13-55-54_968-jvmRun1 surefire-20261209135555216_1tmp surefire_0-20261209135555216_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\david\AppData\Local\Temp\surefire7074279514499070474\surefirebooter-20261209151340241_3.jar C:\Users\david\AppData\Local\Temp\surefire7074279514499070474 2026-12-09T15-13-39_891-jvmRun1 surefire-20261209151340241_1tmp surefire_0-20261209151340241_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\david\Documents\PycharmProjects\SeleniumParallelTestsCrossBrowser\target\test-classes;C:\Users\david\Documents\PycharmProjects\SeleniumParallelTestsCrossBrowser\target\classes;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-java\4.54.0\selenium-java-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar;C:\Users\david\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.54.0\selenium-chrome-driver-4.54.0.jar;C:\Users\david\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.54.0\selenium-chromium-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-latest\4.54.0\selenium-devtools-latest-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v156\4.54.0\selenium-devtools-v156-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v157\4.54.0\selenium-devtools-v157-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v158\4.54.0\selenium-devtools-v158-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.54.0\selenium-edge-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.54.0\selenium-firefox-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.54.0\selenium-ie-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar;C:\Users\david\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\david\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\david\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\david\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\david\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar;C:\Users\david\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar;C:\Users\david\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\david\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.54.0\selenium-safari-driver-4.54.0.jar;C:\Users\david\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar;C:\Users\david\.m2\repository\org\testng\testng\7.0.0\testng-7.0.0.jar;C:\Users\david\.m2\repository\com\beust\jcommander\1.72\jcommander-1.72.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\david\AppData\Local\Temp\surefire9564969324621494278\surefirebooter-20261209135555216_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\david\AppData\Local\Temp\surefire7074279514499070474\surefirebooter-20261209151340241_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.5.1+2-LTS"/>
@@ -64,21 +64,62 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="SeleniumCrossBrowserTest" classname="parallelTest.SeleniumTest" time="11.2">
+  <testcase name="SeleniumCrossBrowserTest" classname="parallelTest.SeleniumTest" time="3.737">
+    <failure message="element not interactable&#10;  (Session info: chrome=158.0.8127.88)&#10;Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;&#10;Driver info: org.openqa.selenium.remote.RemoteWebDriver&#10;Command: [ba8df6c95bcddb638cadf7a9721cc0d0, clickElement {id=f.542869BA3C20EBBB410FD2BF23B82F60.d.5B3046FB55F98888AD95875E7C7D2F1B.e.8}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:39399}, goog:processID: 588, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.19.0.3:4444/sessio..., se:cdpVersion: 158.0.8127.88, se:containerName: 8ed46c0c0bc9, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.19.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.19.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Element: [[RemoteWebDriver: chrome on linux (ba8df6c95bcddb638cadf7a9721cc0d0)] -&gt; xpath: //*[@id=&apos;menu&apos;]/a[2]/li]&#10;Session ID: ba8df6c95bcddb638cadf7a9721cc0d0" type="org.openqa.selenium.ElementNotInteractableException"><![CDATA[org.openqa.selenium.ElementNotInteractableException: 
+element not interactable
+  (Session info: chrome=158.0.8127.88)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.5.1'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [ba8df6c95bcddb638cadf7a9721cc0d0, clickElement {id=f.542869BA3C20EBBB410FD2BF23B82F60.d.5B3046FB55F98888AD95875E7C7D2F1B.e.8}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:39399}, goog:processID: 588, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.19.0.3:4444/sessio..., se:cdpVersion: 158.0.8127.88, se:containerName: 8ed46c0c0bc9, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.19.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.19.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on linux (ba8df6c95bcddb638cadf7a9721cc0d0)] -> xpath: //*[@id='menu']/a[2]/li]
+Session ID: ba8df6c95bcddb638cadf7a9721cc0d0
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:52)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at parallelTest.SeleniumTest.SeleniumCrossBrowserTest(SeleniumTest.java:57)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:584)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:172)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:804)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:145)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:770)
+	at org.testng.TestRunner.run(TestRunner.java:591)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:402)
+	at org.testng.SuiteRunner.access$000(SuiteRunner.java:41)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:443)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:67)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+]]></failure>
     <system-out><![CDATA[Page title is: Google
 ]]></system-out>
-    <system-err><![CDATA[Dec 09, 2026 1:55:56 PM org.openqa.selenium.remote.tracing.opentelemetry.OpenTelemetryTracer createTracer
+    <system-err><![CDATA[Dec 09, 2026 3:13:41 PM org.openqa.selenium.remote.tracing.opentelemetry.OpenTelemetryTracer createTracer
 INFO: Using OpenTelemetry for tracing
 ]]></system-err>
   </testcase>
-  <testcase name="SeleniumCrossBrowserTest" classname="parallelTest.SeleniumTest" time="9.08">
+  <testcase name="SeleniumCrossBrowserTest" classname="parallelTest.SeleniumTest" time="8.302">
     <system-out><![CDATA[Page title is: Google
 ]]></system-out>
   </testcase>
   <testcase name="SeleniumCrossBrowserTest" classname="parallelTest.SeleniumTest" time="0.0">
     <skipped message="Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null &#10;Host info: host: &apos;DESKTOP-6BLQQ6E&apos;, ip: &apos;172.20.80.1&apos;"/>
   </testcase>
-  <testcase name="setUp[Edge](0)" classname="parallelTest.SeleniumTest" time="161.738">
+  <testcase name="setUp[Edge](0)" classname="parallelTest.SeleniumTest" time="169.569">
     <failure message="Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null &#10;Host info: host: &apos;DESKTOP-6BLQQ6E&apos;, ip: &apos;172.20.80.1&apos;" type="org.openqa.selenium.SessionNotCreatedException"><![CDATA[org.openqa.selenium.SessionNotCreatedException: 
 Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
 Host info: host: 'DESKTOP-6BLQQ6E', ip: '172.20.80.1'

@@ -42,7 +42,7 @@ public class SeleniumTest {
     }
 
     @Test 
-    public void SeleniumCrossBrowserTest() {
+    public void SeleniumCrossBrowserTest() throws InterruptedException {
         driver.get("https://www.google.com");
         String title = driver.getTitle();
         System.out.println("Page title is: " + title);
@@ -50,23 +50,30 @@ public class SeleniumTest {
 
         driver.get("https://anupdamoda.github.io/AceOnlineShoePortal/index.html#");
 
+        Thread.sleep(2000);
         driver.findElement(By.xpath("//*[@id='menuToggle']/input")).click();
 
         // Thread.sleep(15000);
 
+        Thread.sleep(2000);
         driver.findElement(By.xpath("//*[@id='menu']/a[2]/li")).click();
 
+        Thread.sleep(2000);
         driver.findElement(By.xpath("//*[@id='usr']")).sendKeys("sa");
+        Thread.sleep(2000);
         driver.findElement(By.xpath("//*[@id='pwd']")).sendKeys("sa");
 
+        Thread.sleep(2000);
         driver.findElement(By.xpath("//*[@id='second_form']/input")).click();
 
+        Thread.sleep(2000);
         WebElement webElement =
                 driver.findElement(By.xpath("//*[@id='ShoeType']"));
 
         webElement.click();
 
         // Assert.assertEquals("Formal Shoes", webElement.getText());
+        Thread.sleep(2000);
         Assert.assertEquals(webElement.getText(), "Formal Shoes");
 
         // webdriver.close();
